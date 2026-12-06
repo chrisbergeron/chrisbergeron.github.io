@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partner with username.md — verified, portable identity for people and their agents</title>
+<meta name="description" content="username.md gives every user one verifiable identity at a URL they own. Partners integrate in under a day: verified badges, OpenID Connect sign-in, or full DID/ATProto handoff. Rev share, bundle, or co-market.">
+<link rel="canonical" href="https://chrisbergeron.com/partners/username-md/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Partner with username.md">
+<meta property="og:description" content="Verified, portable identity for your users — integration in under a day. Rev share, bundle, or co-market.">
+<meta property="og:url" content="https://chrisbergeron.com/partners/username-md/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Partner with username.md",
+  "url": "https://chrisbergeron.com/partners/username-md/",
+  "description": "Partnership one-pager for username.md and identity-core: verified, portable identity for people and their agents.",
+  "about": {
+    "@type": "Product",
+    "name": "username.md",
+    "url": "https://username.md",
+    "description": "One verifiable identity at a URL the user owns — human-readable page, signed machine-readable data underneath."
+  },
+  "author": { "@type": "Person", "name": "Chris Bergeron", "url": "https://chrisbergeron.com" }
+}
+</script>
+<style>
+  :root {
+    --ink: #101B26; --ink-2: #18222D; --ink-3: #202C37;
+    --paper: #F5F2EA; --gold: #D4A843; --muted: #8A97A3;
+    --mono: "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--ink); color: var(--paper); font-family: var(--sans); line-height: 1.55; }
+  main { max-width: 46rem; margin: 0 auto; padding: 4rem 1.4rem 2rem; }
+  .kicker { font-family: var(--mono); color: var(--gold); font-size: .85rem; letter-spacing: .06em; margin-bottom: 1rem; }
+  h1 { font-size: clamp(1.9rem, 5.5vw, 3rem); letter-spacing: -.02em; line-height: 1.08; }
+  h1 .u { font-family: var(--mono); color: var(--gold); }
+  .lede { color: var(--muted); font-size: 1.15rem; margin: 1.1rem 0 0; max-width: 38rem; }
+  section { margin-top: 3.2rem; }
+  h2 { font-size: 1.35rem; letter-spacing: -.01em; margin-bottom: 1rem; }
+  h2::before { content: "/ "; font-family: var(--mono); color: var(--gold); }
+  ul { list-style: none; padding: 0; }
+  ul li { padding: .45em 0 .45em 1.4em; position: relative; }
+  ul li::before { content: "/"; font-family: var(--mono); color: var(--gold); position: absolute; left: .1em; }
+  b { color: #fff; }
+  code { font-family: var(--mono); font-size: .92em; color: var(--gold); background: var(--ink-2); padding: .1em .35em; border-radius: 3px; }
+  .level { border: 1px solid var(--ink-3); border-left: 3px solid var(--gold); background: var(--ink-2); padding: .9rem 1.1rem; margin: .8rem 0; }
+  .level .tag { font-family: var(--mono); font-size: .8rem; color: var(--gold); }
+  .level .eff { font-family: var(--mono); font-size: .8rem; color: var(--muted); }
+  .level p { margin-top: .3rem; }
+  .cta { margin-top: 3.5rem; border: 1px solid var(--ink-3); background: var(--ink-2); padding: 1.6rem; text-align: center; }
+  .cta a.btn { display: inline-block; margin-top: 1rem; background: var(--gold); color: var(--ink); font-weight: 700; text-decoration: none; padding: .75rem 1.6rem; border-radius: 4px; }
+  .cta a.btn:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  a { color: var(--gold); }
+  footer { margin-top: 4rem; padding: 1.5rem 0 2.5rem; border-top: 1px solid var(--ink-3); color: var(--muted); font-size: .85rem; font-family: var(--mono); display: flex; flex-wrap: wrap; gap: .4em 1.4em; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">partnerships · username.md × identity-core</p>
+  <h1>who are <span class="u">/u/</span>?<br>Give your users an identity they own.</h1>
+  <p class="lede">username.md is portable, verifiable identity for people — and their agents. Partners integrate in under a day.</p>
+
+  <section>
+    <h2>the identity crisis</h2>
+    <ul>
+      <li><b>Handles are rented, not owned.</b> Platforms own the namespace; users build equity they can't take anywhere.</li>
+      <li><b>Verification doesn't travel.</b> Every platform re-answers "is this really them?" from scratch — checkmarks don't interoperate.</li>
+      <li><b>AI agents broke the old heuristics.</b> Impersonation now scales; users' agents can't tell a person from a puppet.</li>
+      <li>The open web has no neutral, machine-readable answer to <b>"who is this — and can you prove it?"</b></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>what username.md solves</h2>
+    <ul>
+      <li><b>One identity at a URL the user owns:</b> <code>username.md/u/chris</code> — a human page on top, signed machine-readable JSON/Markdown underneath.</li>
+      <li><b>Cryptographically verifiable:</b> HTTP Message Signatures (RFC 9421), DID support (<code>did:web</code>), key-backed proofs.</li>
+      <li><b>Built agent-first:</b> MCP server, A2A agent cards, <code>.well-known</code> discovery — agents resolve and verify identity programmatically.</li>
+      <li><b>A running business, not a whitepaper:</b> live service, paying subscribers, premium handles, published API.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>integration in under a day</h2>
+    <div class="level">
+      <span class="tag">level 1 — verified badge</span> <span class="eff">· an afternoon</span>
+      <p>One GET to the user's profile endpoint (or a <code>rel=me</code> check) → show "verified via username.md." No SDK, no OAuth dance.</p>
+    </div>
+    <div class="level">
+      <span class="tag">level 2 — sign-in / verification flow</span> <span class="eff">· a day</span>
+      <p>Standard OpenID Connect, or browser-native FedCM sign-in.</p>
+    </div>
+    <div class="level">
+      <span class="tag">level 3 — protocol handoff</span> <span class="eff">· ~a week, built with us</span>
+      <p>The user's handle becomes their identity on your network via DID/ATProto — already demonstrated live with a federated social network.</p>
+    </div>
+    <p><b>We write the reference integration with you.</b> Working code, not a PDF.</p>
+  </section>
+
+  <section>
+    <h2>how the money works</h2>
+    <ul>
+      <li><b>rev share</b> — refer users into paid handles or Pro subscriptions; recurring split to you.</li>
+      <li><b>bundle</b> — Pro included in your paid tier at a wholesale per-seat rate. Your plan gets stickier; identity is the feature.</li>
+      <li><b>co-market</b> — no money moves: joint launch, mutual verified badges, shared content and audiences.</li>
+    </ul>
+  </section>
+
+  <div class="cta">
+    <h2 style="margin-bottom:.3rem">the ask</h2>
+    <p>30 minutes with your technical team. We ship the reference integration within a week — at our cost. Small pilot, then a public co-announcement when the numbers work for both of us.</p>
+    <a class="btn" href="mailto:partners@username.md">partners@username.md</a>
+  </div>
+
+  <footer>
+    <span>© Chris Bergeron</span>
+    <a href="https://chrisbergeron.com/">chrisbergeron.com</a>
+    <a href="https://username.md">username.md</a>
+    <a href="mailto:partners@username.md">partners@username.md</a>
+  </footer>
+</main>
+</body>
+</html>
