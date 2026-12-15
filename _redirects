@@ -1,3 +1,11 @@
+# projects.chrisbergeron.com — serve the /projects page at the subdomain root.
+# Host-scoped + forced (200!) so only this subdomain root is rewritten;
+# assets and all other paths still resolve normally from the same deploy.
+https://projects.chrisbergeron.com/  /projects/index.html  200!
+http://projects.chrisbergeron.com/   /projects/index.html  200!
+https://about-me.chrisbergeron.com/  /about/index.html  200!
+http://about-me.chrisbergeron.com/   /about/index.html  200!
+
 # /.well-known/* rewrites — Netlify's build isn't shipping the dot-dir for
 # this site; serve identical content from root-level paths via 200 rewrites.
 # Preserves the /.well-known/* URL surface for ARD/keybase/age consumers.
@@ -5,9 +13,14 @@
 /.well-known/age.pub          /age.pub          200
 /.well-known/keybase.txt      /keybase.txt      200
 
+# Email capture (HC-1135) — keep the function route on every deploy.
+/api/subscribe  /.netlify/functions/subscribe  200
+
 # /p/* — public file share proxied from the pub-share S3 bucket (p-up CLI).
-# Must precede the catchall. Filenames with spaces arrive URL-encoded.
+# Filenames with spaces arrive URL-encoded.
 /p/*  https://pub-chrisbergeron-com.s3.us-east-2.amazonaws.com/:splat  200
 
-# Historical catchall — anything else that doesn't match a real file goes home.
-/*    https://chrisbergeron.com/:splat   301
+# NO catchall. `/* https://chrisbergeron.com/:splat 301` self-loops every
+# missing path (:splat preserves the path) and shadows netlify.toml rules —
+# removed in HC-1495 (preview PR #8); regressed when Netlify's publish branch
+# moved to master. Missing paths must return an honest 404.
