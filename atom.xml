@@ -169,17 +169,17 @@
     <category term="Home" scheme="https://chrisbergeron.com/categories/Home/"/>
     
     
+    <category term="magicmirror" scheme="https://chrisbergeron.com/tags/magicmirror/"/>
+    
+    <category term="linux" scheme="https://chrisbergeron.com/tags/linux/"/>
+    
     <category term="irobot" scheme="https://chrisbergeron.com/tags/irobot/"/>
     
     <category term="roomba" scheme="https://chrisbergeron.com/tags/roomba/"/>
     
     <category term="cli" scheme="https://chrisbergeron.com/tags/cli/"/>
     
-    <category term="linux" scheme="https://chrisbergeron.com/tags/linux/"/>
-    
     <category term="macos" scheme="https://chrisbergeron.com/tags/macos/"/>
-    
-    <category term="magicmirror" scheme="https://chrisbergeron.com/tags/magicmirror/"/>
     
     <category term="dorita" scheme="https://chrisbergeron.com/tags/dorita/"/>
     
@@ -467,13 +467,13 @@
     <category term="Homelab" scheme="https://chrisbergeron.com/categories/Homelab/"/>
     
     
-    <category term="linux" scheme="https://chrisbergeron.com/tags/linux/"/>
-    
     <category term="magicmirror" scheme="https://chrisbergeron.com/tags/magicmirror/"/>
     
     <category term="pi" scheme="https://chrisbergeron.com/tags/pi/"/>
     
     <category term="raspberrypi" scheme="https://chrisbergeron.com/tags/raspberrypi/"/>
+    
+    <category term="linux" scheme="https://chrisbergeron.com/tags/linux/"/>
     
   </entry>
   
@@ -1837,13 +1837,13 @@
     <category term="Professional" scheme="https://chrisbergeron.com/categories/Professional/"/>
     
     
+    <category term="electronics" scheme="https://chrisbergeron.com/tags/electronics/"/>
+    
     <category term="dashwerks" scheme="https://chrisbergeron.com/tags/dashwerks/"/>
     
     <category term="dashpc" scheme="https://chrisbergeron.com/tags/dashpc/"/>
     
     <category term="dssc" scheme="https://chrisbergeron.com/tags/dssc/"/>
-    
-    <category term="electronics" scheme="https://chrisbergeron.com/tags/electronics/"/>
     
   </entry>
   

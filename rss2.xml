@@ -182,17 +182,17 @@
       <category domain="https://chrisbergeron.com/categories/Home/">Home</category>
       
       
+      <category domain="https://chrisbergeron.com/tags/magicmirror/">magicmirror</category>
+      
+      <category domain="https://chrisbergeron.com/tags/linux/">linux</category>
+      
       <category domain="https://chrisbergeron.com/tags/irobot/">irobot</category>
       
       <category domain="https://chrisbergeron.com/tags/roomba/">roomba</category>
       
       <category domain="https://chrisbergeron.com/tags/cli/">cli</category>
       
-      <category domain="https://chrisbergeron.com/tags/linux/">linux</category>
-      
       <category domain="https://chrisbergeron.com/tags/macos/">macos</category>
-      
-      <category domain="https://chrisbergeron.com/tags/magicmirror/">magicmirror</category>
       
       <category domain="https://chrisbergeron.com/tags/dorita/">dorita</category>
       
@@ -500,13 +500,13 @@
       <category domain="https://chrisbergeron.com/categories/Homelab/">Homelab</category>
       
       
-      <category domain="https://chrisbergeron.com/tags/linux/">linux</category>
-      
       <category domain="https://chrisbergeron.com/tags/magicmirror/">magicmirror</category>
       
       <category domain="https://chrisbergeron.com/tags/pi/">pi</category>
       
       <category domain="https://chrisbergeron.com/tags/raspberrypi/">raspberrypi</category>
+      
+      <category domain="https://chrisbergeron.com/tags/linux/">linux</category>
       
       
       <comments>https://chrisbergeron.com/2021/06/05/Creating-a-Magic-Mirror-with-a-Raspberry-Pi-3/#disqus_thread</comments>
@@ -1974,13 +1974,13 @@
       <category domain="https://chrisbergeron.com/categories/Professional/">Professional</category>
       
       
+      <category domain="https://chrisbergeron.com/tags/electronics/">electronics</category>
+      
       <category domain="https://chrisbergeron.com/tags/dashwerks/">dashwerks</category>
       
       <category domain="https://chrisbergeron.com/tags/dashpc/">dashpc</category>
       
       <category domain="https://chrisbergeron.com/tags/dssc/">dssc</category>
-      
-      <category domain="https://chrisbergeron.com/tags/electronics/">electronics</category>
       
       
       <comments>https://chrisbergeron.com/2004/09/13/DashPC-Startup-and-Shutdown-Controller/#disqus_thread</comments>
